@@ -1460,6 +1460,10 @@ function showProject(slug) {
 		const thumbnails = thumbnailContainer ? Array.from(thumbnailContainer.children) : [];
 
 		let activeIndex = 0;
+		if (activeCategory === 'photo' || activeCategory === 'film') {
+			const selector = activeCategory === 'photo' ? 'img' : '.video-wrapper';
+			activeIndex = Math.max(0, items.findIndex(item => item.matches(selector)));
+		}
 		let isThrottled = false;
 		let isTouchThrottled = false;
 
