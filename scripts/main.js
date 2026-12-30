@@ -1018,7 +1018,8 @@ function showProject(slug) {
 	const categories = Array.isArray(project.fields.category)
 		? project.fields.category
 		: [project.fields.category || ''];
-	const category = categories[0].trim().toLowerCase();
+	const projectCategories = categories.map(cat => cat.trim().toLowerCase());
+	const category = projectCategories.includes(activeCategory) ? activeCategory : projectCategories[0];
 
 	const $postContainer = $('<div>').attr('id', 'post').addClass('hide');
 
@@ -1417,7 +1418,8 @@ function showProject(slug) {
 
 	const singleIndex = $('#single-index');
 
-	if (singleIndex.children().length === 0) {
+	if (!singleIndex.children().length || singleIndex.data('category') !== category) {
+		singleIndex.empty().data('category', category);
 		relatedProjects.forEach(p => {
 			const $item = $('<div>');
 			const $link = $('<a>')
