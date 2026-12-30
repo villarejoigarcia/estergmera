@@ -161,7 +161,7 @@ const content = {
     },
     {
       "fields": {
-        "title": "25N - Generalitat de Catalunya",
+        "title": "25N",
         "client": "Generalitat de Catalunya",
         "category": [
           "Film"
