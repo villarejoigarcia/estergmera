@@ -109,6 +109,30 @@ const content = {
     },
     {
       fields: {
+        title: "Soul Blackout",
+        client: "Hadren",
+        category: ["Film"],
+        duration: "",
+      },
+      credits: [
+        "Directed by Ester G. Mera",
+        "Producer Paula Roselló",
+        "DOP Darío Rivera",
+        "Art Joel Izeon, Aitor Rubio",
+        "Stylist Tes Rosmeri",
+        "MUA Dylan López",
+        "Hair Candelaria Umaña",
+        "Edit Sergio Jacinto",
+        "Color Alberto Rodríguez at Artic Pospo",
+        "Graphic Design DueloDuelo"
+      ],
+      media: [
+        { type: "clip", clip: "images/estergmera_soulblackout.webm" },
+        { type: "video", id: "815613535" },
+      ]
+    },
+    {
+      fields: {
         title: "Music Makers",
         client: "Caixa Forum +",
         category: ["Film"],
@@ -324,30 +348,6 @@ const content = {
         { type: "image", src: "images/estergmera_pitaya_6.webp" },
         { type: "image", src: "images/estergmera_pitaya_7.webp" },
         { type: "image", src: "images/estergmera_pitaya_8.webp" }
-      ]
-    },
-    {
-      fields: {
-        title: "Soul Blackout",
-        client: "Hadren",
-        category: ["Film"],
-        duration: "",
-      },
-      credits: [
-        "Directed by Ester G. Mera",
-        "Producer Paula Roselló",
-        "DOP Darío Rivera",
-        "Art Joel Izeon, Aitor Rubio",
-        "Stylist Tes Rosmeri",
-        "MUA Dylan López",
-        "Hair Candelaria Umaña",
-        "Edit Sergio Jacinto",
-        "Color Alberto Rodríguez at Artic Pospo",
-        "Graphic Design DueloDuelo"
-      ],
-      media: [
-        { type: "clip", clip: "images/estergmera_soulblackout.webm" },
-        { type: "video", id: "815613535" },
       ]
     },
     {
