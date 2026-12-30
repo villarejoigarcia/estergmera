@@ -4,6 +4,46 @@ const content = {
   
   projects: [
     {
+      "fields": {
+        "title": "Sanidad Universal",
+        "client": "Ministerio de Sanidad",
+        "category": [
+          "Film"
+        ],
+        "duration": ""
+      },
+      "credits": [
+        "Produced by Corte A Films",
+        "Directed by Ester G. Mera",
+        "Agency VIM Studio",
+        "EP Jana Llopart",
+        "Producer Aina de Paladella Oto",
+        "1st AD Maria Burgués",
+        "Casting Director Daniel Cuello-Esparrell",
+        "DOP Carlos Rodil",
+        "Gaffer Daniel Bernús Pérez",
+        "1st AC Ivan Buñuel",
+        "Art Direction Mònica Fornells",
+        "Stylist Sofía Vaca Fernandez",
+        "Make-up Artist Celia Monzo",
+        "Location Sound David Gascón at 114 Studio",
+        "Post-production Coordinator Dani Borges",
+        "Edit Sergio Jacinto",
+        "Original Music & Sound Design DAAX",
+        "Color Mario Lorente"
+      ],
+      "media": [
+        {
+          "type": "clip",
+          "clip": "images/estergmera_sanidad.webm"
+        },
+        {
+          "type": "video",
+          "id": "1258748108"
+        }
+      ]
+    },
+    {
       fields: {
         title: "Huevos",
         client: "Ministerio de Igualdad",
@@ -63,6 +103,30 @@ const content = {
     }, 
     {
       fields: {
+        title: "Soul Blackout",
+        client: "Hadren",
+        category: ["Film"],
+        duration: "",
+      },
+      credits: [
+        "Directed by Ester G. Mera",
+        "Producer Paula Roselló",
+        "DOP Darío Rivera",
+        "Art Joel Izeon, Aitor Rubio",
+        "Stylist Tes Rosmeri",
+        "MUA Dylan López",
+        "Hair Candelaria Umaña",
+        "Edit Sergio Jacinto",
+        "Color Alberto Rodríguez at Artic Pospo",
+        "Graphic Design DueloDuelo"
+      ],
+      media: [
+        { type: "clip", clip: "images/estergmera_soulblackout.webm" },
+        { type: "video", id: "815613535" },
+      ]
+    },
+    {
+      fields: {
         title: "A Mar Libre",
         client: "A Mar Libre",
         category: ["Film", "Photo"],
@@ -105,30 +169,6 @@ const content = {
         { type: "image", src: "images/estergmera_amarlibre_19.webp" },
         { type: "image", src: "images/estergmera_amarlibre_20.webp" },
         { type: "image", src: "images/estergmera_amarlibre_21.webp" }
-      ]
-    },
-    {
-      fields: {
-        title: "Soul Blackout",
-        client: "Hadren",
-        category: ["Film"],
-        duration: "",
-      },
-      credits: [
-        "Directed by Ester G. Mera",
-        "Producer Paula Roselló",
-        "DOP Darío Rivera",
-        "Art Joel Izeon, Aitor Rubio",
-        "Stylist Tes Rosmeri",
-        "MUA Dylan López",
-        "Hair Candelaria Umaña",
-        "Edit Sergio Jacinto",
-        "Color Alberto Rodríguez at Artic Pospo",
-        "Graphic Design DueloDuelo"
-      ],
-      media: [
-        { type: "clip", clip: "images/estergmera_soulblackout.webm" },
-        { type: "video", id: "815613535" },
       ]
     },
     {
