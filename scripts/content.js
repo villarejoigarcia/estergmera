@@ -160,6 +160,48 @@ const content = {
       ]
     },
     {
+      "fields": {
+        "title": "25N - Generalitat de Catalunya",
+        "client": "Generalitat de Catalunya",
+        "category": [
+          "Film"
+        ],
+        "duration": ""
+      },
+      "credits": [
+        "Produced by Oxigeno",
+        "Directed by Ester G. Mera",
+        "Agency Smäll + Twoelf",
+        "EP Joan Coca",
+        "Producer Claudia Baurier",
+        "Line Producer & Production Manager Lluís Bogunyà",
+        "Production Coordinator Ana Wiswell Aponte",
+        "DOP Darío Rivera",
+        "Art Direction L’Arxiu",
+        "Casting Belén Calafell",
+        "AD Dani Velázquez",
+        "Stylist Isabel Domènech",
+        "Make-up Anna Catot",
+        "1st AC Ivan Buñuel",
+        "2nd AC Joserra Ripoll",
+        "Gaffer Carlo Vernetti-Blina",
+        "Key Grip Oski Puente Gutierrez",
+        "Edit Sergio Jacinto",
+        "Sound Xevi Estudi",
+        "Color David Castañón"
+      ],
+      "media": [
+        {
+          "type": "clip",
+          "clip": "images/estergmera_25n.webm"
+        },
+        {
+          "type": "video",
+          "id": "1157883517"
+        }
+      ]
+    },
+    {
       fields: {
         title: "Parajumpers",
         client: "METAL",
